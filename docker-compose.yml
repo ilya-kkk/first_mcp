@@ -1,0 +1,14 @@
+services:
+  first-mcp:
+    build: .
+    image: first-mcp:latest
+    working_dir: /app
+    command: ["python", "server.py"]
+    networks:
+      - mcp_net
+
+networks:
+  mcp_net:
+    name: first-mcp-cursor-net
+
+

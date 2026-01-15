@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "first-mcp": {
+      "command": "docker",
+      "args": [
+        "compose",
+        "-p",
+        "first-mcp-cursor",
+        "-f",
+        "/home/user/Рабочий стол/first_mcp/docker-compose.yml",
+        "run",
+        "--rm",
+        "-T",
+        "first-mcp"
+      ]
+    }
+  }
+}
+
